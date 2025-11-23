@@ -1,0 +1,15 @@
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication7\WindowsApplication7\bin\Debug\WindowsApplication7.exe.config
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication7\WindowsApplication7\bin\Debug\WindowsApplication7.exe
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication7\WindowsApplication7\bin\Debug\WindowsApplication7.pdb
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication7\WindowsApplication7\bin\Debug\WindowsApplication7.xml
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication7\WindowsApplication7\obj\Debug\WindowsApplication7.vbprojResolveAssemblyReference.cache
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication7\WindowsApplication7\obj\Debug\WindowsApplication7.Form1.resources
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication7\WindowsApplication7\obj\Debug\WindowsApplication7.Resources.resources
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication7\WindowsApplication7\obj\Debug\WindowsApplication7.vbproj.GenerateResource.Cache
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication7\WindowsApplication7\obj\Debug\WindowsApplication7.exe
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication7\WindowsApplication7\obj\Debug\WindowsApplication7.xml
+c:\users\pc\documents\visual studio 2015\Projects\WindowsApplication7\WindowsApplication7\obj\Debug\WindowsApplication7.pdb
+C:\Users\pc\Documents\Visual Studio 2015\Projects\الة حاسبهةبسيطة + الة حاسبة متقدمة\WindowsApplication7\WindowsApplication7\bin\Debug\WindowsApplication7.exe.config
+C:\Users\pc\Documents\Visual Studio 2015\Projects\الة حاسبهةبسيطة + الة حاسبة متقدمة\WindowsApplication7\WindowsApplication7\obj\Debug\WindowsApplication7.exe
+C:\Users\pc\Documents\Visual Studio 2015\Projects\الة حاسبهةبسيطة + الة حاسبة متقدمة\WindowsApplication7\WindowsApplication7\obj\Debug\WindowsApplication7.xml
+C:\Users\pc\Documents\Visual Studio 2015\Projects\الة حاسبهةبسيطة + الة حاسبة متقدمة\WindowsApplication7\WindowsApplication7\obj\Debug\WindowsApplication7.pdb
